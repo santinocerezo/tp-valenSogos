@@ -1,0 +1,74 @@
+[
+    {
+        "legajo": 482931,
+        "nombre": "Mariano",
+        "apellido": "Fernández",
+        "egreso": 1995,
+        "plan": 1991,
+        "nota_promedio": 9.2
+    },
+    {
+        "legajo": 731204,
+        "nombre": "Fernanda",
+        "apellido": "López",
+        "egreso": 1998,
+        "plan": 1991,
+        "nota_promedio": 8.1
+    },
+    {
+        "legajo": 615098,
+        "nombre": "Gonzalo",
+        "apellido": "Pérez",
+        "egreso": 2008,
+        "plan": 2003,
+        "nota_promedio": 9.5
+    },
+    {
+        "legajo": 209473,
+        "nombre": "Lucía",
+        "apellido": "González",
+        "egreso": 2012,
+        "plan": 2003,
+        "nota_promedio": 7.4
+    },
+    {
+        "legajo": 884512,
+        "nombre": "Santiago",
+        "apellido": "Gómez",
+        "egreso": 2024,
+        "plan": 2024,
+        "nota_promedio": 9.0
+    },
+    {
+        "legajo": 357860,
+        "nombre": "Valentina",
+        "apellido": "Sosa",
+        "egreso": 2026,
+        "plan": 2024,
+        "nota_promedio": 8.7
+    },
+    {
+        "legajo": 142905,
+        "nombre": "Fernando",
+        "apellido": "Ramírez",
+        "egreso": 1999,
+        "plan": 1991,
+        "nota_promedio": 6.5
+    },
+    {
+        "legajo": 503217,
+        "nombre": "Camila",
+        "apellido": "Díaz",
+        "egreso": 2020,
+        "plan": 2003,
+        "nota_promedio": 9.8
+    },
+    {
+        "legajo": 690143,
+        "nombre": "Tomás",
+        "apellido": "Martínez",
+        "egreso": 2005,
+        "plan": 2003,
+        "nota_promedio": 6.0
+    }
+]
